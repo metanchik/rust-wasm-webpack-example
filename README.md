@@ -1,3 +1,11 @@
+# Rust Wasm Webpack example
+
+Updated version of what you get from running 
+```sh
+npm init rust-webpack your-package-name
+```
+referenced from https://wasm-bindgen.github.io/wasm-pack/book/tutorials/hybrid-applications-with-webpack/using-your-library.html
+
 ## How to install
 
 ```sh
